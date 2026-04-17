@@ -3,7 +3,7 @@ name: Ruff Check
 on:
   pull_request:
     branches:
-      - main
+      - sanjeevtest-ruff-root-settings
 
 jobs:
   ruff-check:
